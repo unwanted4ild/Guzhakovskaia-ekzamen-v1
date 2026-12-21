@@ -107,3 +107,30 @@ h1 {
     color: #7c756d;
     margin-bottom: 6px;
 }
+.catalog strong {
+    display: flex;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+.catalog p {
+    margin: 0;
+    color: #5a554f;
+    font-size: 15px;
+}
+.action {
+    display: inline-block;
+    color: #5a554f;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    font-size: 15px;
+}
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 16px;
+    border-top: 1px solid #d6d1c7;
+    color: #736c64;
+    font-size: 13px;
+}
