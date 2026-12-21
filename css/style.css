@@ -91,3 +91,19 @@ h1 {
     min-width: 150px;
     color: #744e48;
 }
+.value {
+    color: #4f4a44;
+    flex: 1;
+    min-width: 220;
+}
+.catalog li {
+    padding: 18px 0;
+    border-bottom: 1px solid #d6d1c7;
+}
+.list {
+    font-family: system-ui, sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: #7c756d;
+    margin-bottom: 6px;
+}
